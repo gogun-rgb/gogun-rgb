@@ -2,6 +2,21 @@
 
 Business student building practical AI safety, developer, and data-driven research tools with Python and TypeScript.
 
+## Start Here
+
+| Project | Best first look | Why it is worth opening |
+| --- | --- | --- |
+| [VibeProof](https://github.com/gogun-rgb/vibeproof) | AI repository preflight scanner | Clear security boundary, CLI-first workflow, monorepo structure, tests, and a web UI. |
+| [Repo Health Inspector](https://github.com/gogun-rgb/repo-health-inspector) | Portfolio-readiness CLI | Small Python package with explicit scoring rules, reports, tests, and packaging metadata. |
+| [MCP Permission Checklist Generator](https://github.com/gogun-rgb/mcp-permission-checklist-generator) | Permission-risk UX | Beginner-friendly security checklist with deterministic scoring and optional AI explanation. |
+| [AlphaTalk Lab](https://github.com/gogun-rgb/alpha-talk-lab) | Data-driven research app | FastAPI and Next.js project that turns investment questions into testable hypotheses. |
+
+What I want reviewers to notice first:
+
+- Each project should run without paid AI services whenever the core workflow can be deterministic.
+- READMEs call out setup, test, fallback, and security boundaries instead of only listing features.
+- I prefer small, inspectable systems over broad demos with unclear execution paths.
+
 ## About Me
 
 - I am a Business Administration student at Jeonnam National University, exploring how practical software can make AI-assisted work safer, more transparent, and easier to use.
@@ -22,6 +37,13 @@ Business student building practical AI safety, developer, and data-driven resear
 - Python and TypeScript projects with visible setup, test, and CI paths
 
 ## Featured Projects
+
+### [VibeProof](https://github.com/gogun-rgb/vibeproof)
+
+A static preflight scanner for public GitHub repositories and local folders.
+It flags risky install hooks, agent instructions, MCP permissions, container settings, direct dependency risk, and secret-like text before an AI coding tool runs repository code.
+
+`TypeScript monorepo` | `CLI and web app` | `static scanner rules` | `evidence-backed findings` | `Vitest/Playwright` | `CI`
 
 ### [AlphaTalk Lab](https://github.com/gogun-rgb/alpha-talk-lab)
 
