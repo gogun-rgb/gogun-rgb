@@ -4,7 +4,7 @@ Business student building practical AI safety, developer, and data-driven resear
 
 ## About Me
 
-- I am a Business Administration student at Jeonnam National University, exploring how practical software can make AI-assisted work safer, more transparent, and easier to use.
+- I am a Business Administration student, exploring how practical software can make AI-assisted work safer, more transparent, and easier to use.
 - My background is not computer science, so I try to learn by building small tools that actually run, can be tested, and can be explained clearly.
 - I am interested in trustworthy AI automation, agent permission tools, developer tools, local-first applications, and data-driven research workflows.
 - I use Python and TypeScript together, with attention to tests, CI, documentation, reproducible results, and maintainable project structure.
